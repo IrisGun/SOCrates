@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "socrates"
+version = "0.1.0"
+description = "Data science and LLMs for SOC alert triage, built step by step"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "pyarrow>=14", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab", "nbconvert", "ipykernel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
