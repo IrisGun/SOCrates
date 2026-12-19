@@ -7,11 +7,10 @@
 
 | term | meaning |
 |---|---|
-| **SOC** | Security Operations Center. A team that watches company machines for attacks. |
-| **EDR** | An agent on each machine. Logs what programs do: start, open files, connect. |
-| **SIEM** | Central log storage + detection rules. When a rule matches, it fires an **alert**. |
-| **Analyst** | The human who checks each alert: real attack or not? |
-| **False positive (FP)** | An alert about something harmless. A false alarm. |
+| **SOC** | `Security Operations Center` A team that watches company machines for attacks. |
+| **EDR** | `Endpoint Detection & Response` An agent on each machine. Logs what programs do: start, open files, connect. |
+| **SIEM** | `Security Information & Event Management` Central log storage + detection rules. When a rule matches, it fires an **alert**. |
+| **Analyst** | The human who checks each alert: real attack (TP) or not (FP)? |
 | **Triage** | Deciding which alerts matter and which one to check first. |
 
 ## What the reading says
@@ -19,12 +18,11 @@
 The same chain shows up again and again:
 
 ```
-too many alerts -> most are false positives -> analysts get tired (alert fatigue)
+too many alerts -> most are false positives -> alert fatigue
                 -> real attacks get missed in the noise
 ```
 
-- Practitioners report high false positive rates and say every alert still needs
-  manual checking. The word "false positive" itself is used loosely.
+- Practitioners report high false positivVe rates and say every alert still needs manual checking. The word "false positive" itself is used loosely.
   ([Alahmadi et al., USENIX Security 2022, "99% False Positives"](https://usenix.org/conference/usenixsecurity22/presentation/alahmadi))
 - Industry surveys say analysts ignore alerts when the queue is full.
   ([IDC/FireEye survey, via Cybersecurity Dive](https://www.cybersecuritydive.com/news/security-alert-analyst-SOC-idc-fireeye/595111/))
