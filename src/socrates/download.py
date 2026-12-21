@@ -11,6 +11,8 @@ import urllib.request
 from socrates.paths import CONFIG, RAW
 
 BASE_URL = "https://raw.githubusercontent.com/OTRF/Security-Datasets/master/"
+# added in step 03: per-dataset metadata (description, tools, attacker's console)
+METADATA_URL = BASE_URL + "datasets/atomic/_metadata/"
 
 
 def read_manifest():
@@ -28,6 +30,15 @@ def main():
         urllib.request.urlretrieve(BASE_URL + row["path"], out)
         print(f"[{i}/{len(rows)}] {row['dataset']}")
     print(f"{len(rows)} files in {RAW}")
+
+    meta_dir = RAW / "metadata"
+    meta_dir.mkdir(exist_ok=True)
+    with_id = [row for row in rows if row["otrf_id"]]  # 7 datasets have no OTRF id
+    for row in with_id:
+        out = meta_dir / f"{row['dataset']}.yaml"
+        if not out.exists():
+            urllib.request.urlretrieve(METADATA_URL + f"{row['otrf_id']}.yaml", out)
+    print(f"{len(with_id)} metadata files in {meta_dir}")
 
 
 if __name__ == "__main__":
