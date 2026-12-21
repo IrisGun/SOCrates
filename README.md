@@ -23,4 +23,11 @@ python -m socrates.normalize       # normalize into one table.
 jupyter lab notebooks/
 ```
 
-Data: [OTRF Security-Datasets](https://github.com/OTRF/Security-Datasets) (MIT).
+## Data: heads up, there are two datasets
+
+| dataset | what | labels |
+|---|---|---|
+| [OTRF Security-Datasets](https://github.com/OTRF/Security-Datasets) | raw Sysmon logs | **none** |
+| [Microsoft GUIDE](https://arxiv.org/abs/2407.09017v4) | real SOC alerts | **analyst verdicts: TP / BP / FP** |
+
+They are different data with no shared key. Why both: [00](journal/00-problem-framing.md).

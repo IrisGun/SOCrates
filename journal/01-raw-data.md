@@ -6,6 +6,9 @@ Code: `src/socrates/download.py`, `notebooks/01_raw_data.ipynb`
 
 ## Where the data comes from
 
+> **Heads up:** this is dataset 1 of 2, and it has no labels.
+> The labeled one (Microsoft GUIDE, real SOC alerts) comes in at step 05. Why: [00](00-problem-framing.md).
+
 [OTRF Security-Datasets](https://github.com/OTRF/Security-Datasets), formerly called
 **Mordor**, part of the Open Threat Research Forge (MIT license).
 The authors run real attack techniques in a small Windows lab and record the logs.

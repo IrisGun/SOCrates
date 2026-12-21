@@ -65,20 +65,27 @@ Translate each pain into a data problem:
 Fraud detection looks like a cousin of this problem: rare positives, an adversary who
 adapts, and a graph of accounts. Compared in step 08.
 
+## Heads up: two datasets, not one
+
+> **OTRF** = raw EDR logs, **no labels** -> steps 01-04, 07, 09.
+> **Microsoft GUIDE** = real alerts, **analyst labels (TP / BP / FP)** -> steps 05, 06, 11.
+>
+> Different data. No shared key. Labels and models do **not** transfer. Common ground: MITRE ATT&CK.
+
 ## Roadmap
 
-| step | topic | format | check |
-|---|---|---|---|
-| 01 | Raw data | notebook | done |
-| 02 | Normalize | `.py` | done |
-| 03 | Labeling | `.py` + notebook |
-| 04 | Feature engineering | `.py` + notebook |
-| 05 | Evaluation | `.py` |
-| 06 | Classification | `.py` |
-| 07 | Anomaly detection | `.py` |
-| 08 | Security analytics + fraud comparison (if any) | `.py` + notebook |
-| 09 | Graph modeling (if any) | `.py` + notebook |
-| 10 | LLM, embeddings, RAG (if any) | `.py` |
-| 11 | MLOps: drift, data quality | `.py` |
+| step | topic | data | format | check |
+|---|---|---|---|---|
+| 01 | Raw data | OTRF | notebook | done |
+| 02 | Normalize | OTRF | `.py` | done |
+| 03 | Labeling (weak) | OTRF | `.py` + notebook | count it partialy |
+| 04 | Feature engineering | OTRF | `.py` + notebook |
+| 05 | Evaluation | GUIDE | `.py` |
+| 06 | Classification | GUIDE | `.py` |
+| 07 | Anomaly detection | OTRF | `.py` |
+| 08 | Security analytics + fraud comparison (if any) | both | `.py` + notebook |
+| 09 | Graph modeling (if any) | OTRF | `.py` + notebook |
+| 10 | LLM, embeddings, RAG (if any) | both | `.py` |
+| 11 | MLOps: drift, data quality | GUIDE | `.py` |
 
-Notebooks = exploration. Anything that runs more than once = `src/socrates/`.
+Notebooks = exploration. Anything that runs more than once = `src/socrates/`
