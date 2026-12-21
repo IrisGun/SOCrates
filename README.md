@@ -19,6 +19,7 @@ uv venv .venv
 uv pip install --python .venv/bin/python -e ".[notebook]"
 source .venv/bin/activate
 python -m socrates.download        # 113 datasets, 57 MB -> data/raw/
+python -m socrates.normalize       # normalize into one table.
 jupyter lab notebooks/
 ```
 
