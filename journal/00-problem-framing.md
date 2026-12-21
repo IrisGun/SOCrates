@@ -78,7 +78,7 @@ adapts, and a graph of accounts. Compared in step 08.
 |---|---|---|---|---|
 | 01 | Raw data | OTRF | notebook | done |
 | 02 | Normalize | OTRF | `.py` | done |
-| 03 | Labeling (weak) | OTRF | `.py` + notebook | count it partialy |
+| 03 | Labeling (weak) | OTRF | `.py` + notebook | paused |
 | 04 | Feature engineering | OTRF | `.py` + notebook |
 | 05 | Evaluation | GUIDE | `.py` |
 | 06 | Classification | GUIDE | `.py` |

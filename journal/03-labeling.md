@@ -2,6 +2,8 @@
 
 > 0 labels, 106 incident stories, no time to read them. Let rules do it.
 
+**Status: paused.** No labels built yet. Moving on to features (they don't need labels); back here later.
+
 ## Setup
 
 - Dataset name != label (1 class only).
