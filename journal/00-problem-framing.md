@@ -67,10 +67,10 @@ adapts, and a graph of accounts. Compared in step 08.
 
 ## Roadmap
 
-| step | topic | format |
-|---|---|---|
-| 01 | Raw data | notebook |
-| 02 | Normalize | `.py` |
+| step | topic | format | check |
+|---|---|---|---|
+| 01 | Raw data | notebook | done |
+| 02 | Normalize | `.py` | done |
 | 03 | Labeling | `.py` + notebook |
 | 04 | Feature engineering | `.py` + notebook |
 | 05 | Evaluation | `.py` |
