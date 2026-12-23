@@ -80,8 +80,8 @@ adapts, and a graph of accounts. Compared in step 08.
 | 02 | Normalize | OTRF | `.py` | done |
 | 03 | Labeling (weak) | OTRF | `.py` + notebook | paused |
 | 04 | Feature engineering | OTRF | `.py` + notebook | WIP |
-| 05 | Evaluation | GUIDE | `.py` | switch to labeled dataset |
-| 06 | Classification | GUIDE | `.py` |
+| 05 | Metric, split, baseline | GUIDE | `.py` + notebook | done |
+| 06 | Classification | GUIDE | `.py` + notebook | done (first pass) |
 | 07 | Anomaly detection | OTRF | `.py` |
 | 08 | Security analytics + fraud comparison (if any) | both | `.py` + notebook |
 | 09 | Graph modeling (if any) | OTRF | `.py` + notebook |
