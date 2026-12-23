@@ -1,0 +1,18 @@
+{
+  "run": "2026-12-23T00:49:06+00:00",
+  "test": {
+    "macro_f1": 0.905,
+    "tp_recall": 0.848,
+    "n": 303220
+  },
+  "test_known_orgs": {
+    "macro_f1": 0.905,
+    "tp_recall": 0.849,
+    "n": 302755
+  },
+  "test_new_orgs": {
+    "macro_f1": 0.568,
+    "tp_recall": 0.406,
+    "n": 465
+  }
+}
